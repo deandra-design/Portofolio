@@ -1,0 +1,12 @@
+{
+  "name": "toukoum-clone",
+  "version": "1.0.0",
+  "description": "Clone website toukoum.fr with Node.js and Express backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
